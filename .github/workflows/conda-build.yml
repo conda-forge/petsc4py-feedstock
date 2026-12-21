@@ -313,7 +313,7 @@ jobs:
           - CONFIG: osx_arm64_mpimpichpython3.11.____cpythonscalarcomplex
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -324,7 +324,7 @@ jobs:
           - CONFIG: osx_arm64_mpimpichpython3.11.____cpythonscalarreal
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -335,7 +335,7 @@ jobs:
           - CONFIG: osx_arm64_mpiopenmpipython3.11.____cpythonscalarcomplex
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
@@ -346,7 +346,7 @@ jobs:
           - CONFIG: osx_arm64_mpiopenmpipython3.11.____cpythonscalarreal
             STORE_BUILD_ARTIFACTS: False
             UPLOAD_PACKAGES: True
-            build_workspace_dir: ~/miniforge3/conda-bld
+            build_workspace_dir: /opt/conda-bld
             docker_run_args: 
             free_disk_space: skip
             os: macos
