@@ -1,0 +1,36 @@
+c_compiler:
+- vs
+c_compiler_version:
+- '2022'
+c_stdlib:
+- vs
+channel_sources:
+- conda-forge
+channel_targets:
+- conda-forge main
+device:
+- host
+impi_devel:
+- 2021.19.0
+is_abi3:
+- true
+mpi:
+- impi
+mpich:
+- '5'
+numpy:
+- '2'
+openmpi:
+- '5'
+pin_run_as_build:
+  python:
+    min_pin: x.x
+    max_pin: x.x
+python:
+- 3.11.* *_cpython
+python_min:
+- '3.11'
+scalar:
+- complex
+target_platform:
+- win-64

@@ -1,0 +1,18 @@
+mpi:
+  - if: unix
+    then: mpich
+  - if: unix
+    then: openmpi
+  - if: win
+    then: impi
+
+scalar:
+  - real
+  - complex
+
+device:
+  - host
+  - if: linux and not ppc64le
+    then: cuda12
+  - if: linux and not ppc64le
+    then: cuda13
