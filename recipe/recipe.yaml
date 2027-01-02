@@ -1,7 +1,7 @@
 context:
   name: petsc4py
-  version: "3.26.2"
-  build: 2
+  version: "3.26.3"
+  build: 0
   version_xy: ${{ (version | split('.'))[:2] | join('.') }}
   python_min: ${{ python_min | default("3.11") }}
   abi3_tag: cp${{ python_min | split(".") | join("") }}
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 06dfb4c80135804015fec0d2842022baddd49f4302bd2450fe2f9abfa60cc1a2
+  sha256: 5531381f00816dd4f3d5b1b118b505a6198c60fe4ce002320c2b61f50bc84ebf
 
 build:
   number: ${{ build }}
